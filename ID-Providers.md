@@ -4,6 +4,7 @@ Please add any providers that you have working with OpenID-Connect-PHP
 |-------------|------------------------------|---|
 | Google      | https://accounts.google.com  | [Obtaining credentials](https://developers.google.com/identity/protocols/OpenIDConnect#getcredentials)  |
 | SalesForce  | https://login.salesforce.com | [Obtaining credentials](https://www.salesforce.com/us/developer/docs/api_rest/) Getting Started -> Quick Start -> Step Two  |
+| Authentik   | on premise | Tested on version [2024.8.2] (https://goauthentik.io/docs/releases/2024.8) |
 
 #### Confirmed not-working (out of the box)
 
